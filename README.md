@@ -33,7 +33,6 @@ It is designed to showcase:
 ├── .gitignore
 ├── requirements.txt
 ├── README.md
-└── try.py
 ```
 
 ## How it works
