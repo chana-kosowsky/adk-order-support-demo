@@ -87,13 +87,19 @@ MOCK_ORDERS = {
 pip install -r requirements.txt
 ```
 
-3. Start the ADK web app:
+3. Create a `.env` file in the project root:
+   ```
+    GOOGLE_API_KEY=your_api_key_here
+    MODEL_NAME=gemini-3.5-flash-lite   # optional
+    ```
+   Get a free API key at https://aistudio.google.com/apikey
+4. Start the ADK web app:
 
 ```bash
 adk web --port 9000
 ```
 
-4. Open the local web UI and try prompts such as:
+5. Open the local web UI and try prompts such as:
 
 - "Where is my order 12345?"
 - "Can you check on my order? I don't remember the number."
