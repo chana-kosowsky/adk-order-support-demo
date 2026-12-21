@@ -32,7 +32,7 @@ It is designed to showcase:
 ├── .env
 ├── .gitignore
 ├── requirements.txt
-├── README.md
+└── README.md
 ```
 
 ## How it works
